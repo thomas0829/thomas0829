@@ -8,6 +8,4 @@ I build software, robotics systems, and automation pipelines. I focus on project
 
 I collaborate with the [PRIOR team at Ai2](https://prior.allenai.org/) on real-world robotics learning and evaluation infrastructure, working hands-on with platforms like Franka FR3, SO-100/SO-101, and YAM. I've fine-tuned and deployed policies including π₀, π₀.₅, ACT, SmolVLA, and Diffusion Policy on real hardware.
 
-My notable projects include **[Seattle Source Ranker (SSR)](https://github.com/thomas0829/Seattle-Source-Ranker)** — a distributed pipeline spanning 400K+ repositories with a React interface for instant filtering and tiered scoring.
-
 I work primarily with Python, C++, ROS2, PyTorch, and distributed systems. I am always improving how things are built, tested, and deployed.
